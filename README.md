@@ -1,2 +1,2 @@
-# E-book-Management-System---Control-Panel
+# E-book-Management-System-Control-Panel
 نظام إدارة الكتب الإلكترونية - لوحة تحكم متكاملة
